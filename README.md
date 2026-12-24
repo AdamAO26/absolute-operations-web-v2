@@ -1,52 +1,42 @@
-# Absolute Operations website
+# Absolute Operations, LLC
 
-Complete local review copy of the current website. Open this folder in VS Code:
+## Precision Drive Solutions
 
-`C:\Users\adamn\Desktop\Absolute\absolute-operations-web-v2`
+**American Ingenuity. Absolute Outcome.**
 
-## Preview
+Absolute Operations, LLC is based in St. George, Utah, and is developing a premium slotless, axial-flux BLDC motor platform with integrated power electronics for aerospace, defense, medical devices, and precision motion applications.
 
-Requires Node.js. No dependencies need to be installed.
+Visit [absoluteoperations.com](https://absoluteoperations.com/) to explore our motor technology, capabilities, and team.
 
-```sh
-node preview-server.mjs
-```
+## Motor Platform
 
-Open http://127.0.0.1:4174/ in your browser. Use the server instead of opening HTML files directly so all page and asset paths resolve correctly.
+Our development focuses on compact direct-drive motion systems that combine mechanical design, electromagnetics, thermal management, and custom controls in an ultra-shallow package.
 
-## Edit
+Key areas of development include:
 
-- `build-pages.mjs`: navigation, page composition, and most page content.
-- `source/founders.html`: founder biographies.
-- `source/sections.html`: shared homepage and product sections.
-- `dist/style.css` and `dist/pages.css`: responsive layouts, navigation styling, and animations.
-- `dist/app.js`: mobile menu and local application-brief download.
-- `dist/assets/`: original company logo and motor/manufacturing illustrations.
+- Slotless winding architecture targeting zero cogging.
+- Direct-drive operation without gear reduction.
+- Integrated power electronics and application-specific controls.
+- Compact thermal paths and electronics packaging.
+- A U.S. manufacturing and traceability strategy.
 
-After changing source content, run `node build-pages.mjs` to regenerate the HTML pages in `dist/`. CSS, JavaScript, and assets are edited directly in `dist/` and preserved by this build.
+Product illustrations and the interactive exploded view communicate a development concept. Specifications are design targets pending prototype testing and validation; they do not establish product qualification or certification.
 
-The website has separate Home, Motor Platform, Custom Integration, Specifications, Industries, Manufacturing, About Us, and Contact pages, plus Defense, Aerospace, and Medical pages.
+## Engineering Services
 
-The existing managed Sites checkout remains in `sites/absolute-motion/`, including its publishing metadata. Root-level files are the local review copy; they do not automatically sync edits back to the hosted site.
+Alongside our proprietary motor development, we offer select mechanical and electrical design and prototype services:
 
-The application brief downloads locally and does not submit an inquiry. Phone layouts were reviewed at 320 × 667 and 390 × 844, including navigation, text wrapping, image proportions, and the motor explorer.
+- Mechanical Design & CAD.
+- Electrical Engineering & Motor Controls.
+- Electromechanical System Development.
+- Design for Manufacturing.
+- Thermal Management.
+- Prototype Manufacturing Support.
 
-The Engineering Services page is at `/engineering-services/` and links to Contact. The application brief remains a local download.
+Project scope defines internal design work and fabrication or specialist services coordinated through external manufacturing partners.
 
-## Scroll-driven 3D motor explorer
+## About This Repository
 
-The Motor Platform page includes a procedural Three.js / GSAP exploded-view explorer. The same experience is available in `dist/motor-explorer.html` as a single self-contained file: open it directly in a WebGL-enabled browser, with no server, network, or build required.
+This repository contains the Absolute Operations website, including its product information, engineering capabilities, founder profiles, and interactive motor visualization.
 
-Edit its `CONFIG` object in `source/motor-explorer.template.html` for part labels, assembled positions, explosion spacing, chapters, reference specifications, and mobile rendering limits. Repackage with `node pack-explorer.mjs`, then run `node build-pages.mjs`. See `source/MOTOR-EXPLORER.md` for implementation and accessibility details.
-
-The explorer was checked at desktop and 390 × 844 phone dimensions, including static exploded mode, chapter navigation, connector selection, and system-flow toggle. This is an illustrative architecture, not validated CAD or qualification evidence.
-
-## Updated brand and compact layouts
-
-The supplied rectangular crosshair logo is rendered in site silver on a transparent background by `dist/assets/absolute-operations-brand.svg`. `source/brand-reference.png` preserves the supplied original; `source/brand-reference-web.jpg` is its lighter web encoding. `prepare-brand.mjs` uses `source/vector-brand.mjs` to generate crisp geometric letter paths, a stronger crosshair, and a larger motor engraving, with no raster mask or external font dependency. Updated branding appears in headers, footers, favicon references, motor illustration, and the 3D motor face.
-
-Main-page layouts were checked at 390 × 844 and 320 × 667, with no page-wide horizontal overflow. The specifications table has its own horizontal scroll area. Phone navigation, proportional images, and the motor explorer controls were also reviewed.
-
-
-
-Home and Motor Platform now share the same procedural 3D motor through motor-explorer.html?view=hero. The engraving sits above the mounting holes. The former reducer comparison is replaced by a slotless / close-to-zero cogging design-target chapter.
+For collaboration and project inquiries, visit our [Contact page](https://absoluteoperations.com/contact/).
